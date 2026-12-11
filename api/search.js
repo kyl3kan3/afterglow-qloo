@@ -1,3 +1,2 @@
-import { createApi } from '../lib/http.mjs';
-const handler=createApi();
-export default (req,res)=>handler(req,res,'/api/search');
+import createApiRoute from '../lib/api-route.mjs';
+export default createApiRoute('/api/search');

@@ -45,8 +45,6 @@ The following local-preview limitation occurred before deployment:
 
 The installed Chromium process failed to create its required Unix socket (`Operation not permitted`) both normally and after reviewed escalation. The available cloud browser rejected the local URL with `ERR_BLOCKED_BY_CLIENT`. The current Sites portable-preview workflow has no supported user-facing preview/forwarding tool available here. No workaround or public publication was used.
 
-`qa/browser_check.py` contains a prepared real-browser regression suite for an environment with working Chromium. It was attempted but did not reach page loading, so it is not counted as passed. The jsdom tests verify DOM interactions, not visual rendering.
-
 ## Remaining release work
 
 1. Configure the already-approved backend Qloo test access through secure user entry, after verifying quota/expiry
